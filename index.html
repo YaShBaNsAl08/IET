@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inline Editable Text</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="editable-wrapper">
+    <div class="label">Username</div>
+    <div class="text-display" id="displayText" onclick="editText()">yash.bansal</div>
+    <input type="text" class="text-input" id="inputText" value="yash.bansal" />
+    <div class="hint">Click text to edit • Press Enter or click outside to save</div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
